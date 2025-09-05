@@ -1,0 +1,27 @@
+[project]
+name = "voice-tui-kit"
+version = "0.0.0"
+description = "Reusable Textual components and base app for voice AI TUIs"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Your Org"}]
+license = {text = "Proprietary"}
+dependencies = [
+  "textual>=0.58",
+  "loguru>=0.7",
+  # Optional: used by BotRunner if integrated with Pipecat
+  # "pipecat-ai>=0.0.0",
+]
+
+[project.urls]
+Homepage = "https://example.com"
+Repository = "https://example.com/repo"
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = {find = {where = ["src"], include = ["voice_tui_kit*" ]}}
+package-dir = {"" = "src"}
+
